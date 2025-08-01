@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "aismartsearch", "aismartsearch\aismartsearch.csproj", "{B122962B-EF9B-4261-A552-BA2CAF814DEE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClassLibrary1", "ClassLibrary1\ClassLibrary1.csproj", "{366B0EEC-AEC6-4501-A66B-CCD0EFE10A2F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B122962B-EF9B-4261-A552-BA2CAF814DEE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B122962B-EF9B-4261-A552-BA2CAF814DEE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B122962B-EF9B-4261-A552-BA2CAF814DEE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B122962B-EF9B-4261-A552-BA2CAF814DEE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{366B0EEC-AEC6-4501-A66B-CCD0EFE10A2F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{366B0EEC-AEC6-4501-A66B-CCD0EFE10A2F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{366B0EEC-AEC6-4501-A66B-CCD0EFE10A2F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{366B0EEC-AEC6-4501-A66B-CCD0EFE10A2F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4EB93B93-F5E6-41D8-9D59-5876B271D9C7}
+	EndGlobalSection
+EndGlobal

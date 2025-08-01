@@ -1,0 +1,191 @@
+[
+  {
+    "ContainingType": "aismartsearch.Controllers.AismartsearchController",
+    "Method": "GetUserById",
+    "RelativePath": "api/Aismartsearch/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "aismartsearch.Controllers.AismartsearchController",
+    "Method": "DeleteUser",
+    "RelativePath": "api/Aismartsearch/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "aismartsearch.Controllers.AismartsearchController",
+    "Method": "GetAnswerAsync",
+    "RelativePath": "api/Aismartsearch/GetAnswer",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userQuestion",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "aismartsearch.Controllers.AismartsearchController",
+    "Method": "GetChat",
+    "RelativePath": "api/Aismartsearch/GetChat",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "aismartsearch.Controllers.AismartsearchController",
+    "Method": "GetRole",
+    "RelativePath": "api/Aismartsearch/GetRole",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "aismartsearch.Controllers.AismartsearchController",
+    "Method": "GetRule",
+    "RelativePath": "api/Aismartsearch/GetRule",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "aismartsearch.Controllers.AismartsearchController",
+    "Method": "GetUser",
+    "RelativePath": "api/Aismartsearch/GetUser",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "aismartsearch.Controllers.AismartsearchController",
+    "Method": "PostChat",
+    "RelativePath": "api/Aismartsearch/PostChat",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "chatdto",
+        "Type": "ClassLibrary1.Domain.Dto.Chatdto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "aismartsearch.Controllers.AismartsearchController",
+    "Method": "PostRole",
+    "RelativePath": "api/Aismartsearch/PostRole",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "roledto",
+        "Type": "ClassLibrary1.Domain.Dto.Roledto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "aismartsearch.Controllers.AismartsearchController",
+    "Method": "PostRule",
+    "RelativePath": "api/Aismartsearch/PostRule",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ruledto",
+        "Type": "ClassLibrary1.Domain.Dto.Ruledto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "aismartsearch.Controllers.AismartsearchController",
+    "Method": "PostUser",
+    "RelativePath": "api/Aismartsearch/PostUser",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userdto",
+        "Type": "ClassLibrary1.Domain.Dto.Userdto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "aismartsearch.Controllers.AismartsearchController",
+    "Method": "Login",
+    "RelativePath": "api/Aismartsearch/Token",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "loginDto",
+        "Type": "ClassLibrary1.Domain.Dto.Logindto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "aismartsearch.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[aismartsearch.WeatherForecast, aismartsearch, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]
